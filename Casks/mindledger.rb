@@ -1,6 +1,6 @@
 cask "mindledger" do
-  version "0.1"
-  sha256 "5734053119c3e946ea6b37cae5404a752abc1341651fe9eccdce0d68e2a461e6"
+  version "0.2"
+  sha256 "e62e53dbbe4fc2fb3d7b1f278c0401e239b3cbcae8d4c2252a1ed8094c28ed1d"
 
   url "https://mindledger.dmalson.com/releases/Mindledger-#{version}.zip"
   name "Mindledger"
