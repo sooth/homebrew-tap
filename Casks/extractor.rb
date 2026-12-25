@@ -8,7 +8,7 @@ cask "extractor" do
   homepage "https://extractor.dmalson.com/"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Extractor.app"
   binary "#{appdir}/Extractor.app/Contents/MacOS/extractor"
