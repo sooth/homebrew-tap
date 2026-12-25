@@ -1,6 +1,6 @@
 cask "simple-meeting-recorder" do
-  version "1.19.0"
-  sha256 "40c15cd6d507ec339f295f402232751d6ae169bc57ef41629f1f1f7c6b8f3bac"
+  version "1.20.0"
+  sha256 "5624a49e29a40663ae8b7533870eed90125bb718be89dc553e5400be0a4935cc"
 
   url "https://github.com/sooth/simple-meeting-recorder-releases/releases/download/v#{version}/SimpleMeetingRecorder-#{version}.zip"
   name "Simple Meeting Recorder"

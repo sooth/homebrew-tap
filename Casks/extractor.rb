@@ -1,6 +1,6 @@
 cask "extractor" do
-  version "0.1.6"
-  sha256 "8a226ad580ec639886fba466dcde85ea2766cd7caf3007914c74763ec84dc96e"
+  version "0.1.7"
+  sha256 "9f9919f22890d63a5400b7f496ef4f94a07880c7831f6562fc4c4d8481ebefc9"
 
   url "https://github.com/sooth/extractor-releases/releases/download/v#{version}/Extractor-#{version}.zip"
   name "Extractor"

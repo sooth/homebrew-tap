@@ -1,6 +1,6 @@
 cask "clientry" do
-  version "1.5.1"
-  sha256 "8dbfe3364026fb6faa870fea70a3e6608cd961f86aee0cdc9e7dc051f65aa951"
+  version "1.6"
+  sha256 "b2215dddcfc1aaf28ee1f07100a7e9855c6c69b587c76bdf2776aa38adc957c8"
 
   url "https://clientry.dmalson.com/releases/Clientry-#{version}.zip"
   name "Clientry"
