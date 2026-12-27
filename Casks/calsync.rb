@@ -1,6 +1,6 @@
 cask "calsync" do
-  version "1.26.0"
-  sha256 "98a3cdc30aa2bfdda4c7201d0e92737faf7ec7bc92285862316aeabf319ff31a"
+  version "1.27.0"
+  sha256 "5cfdcce422759671e7d7ceb4ba31528dc427b4c376f13fd7d667768fe71ca3f2"
 
   url "https://sync365cal.com/releases/CalSync-#{version}.zip"
   name "CalSync"
