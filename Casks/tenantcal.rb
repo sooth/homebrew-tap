@@ -1,6 +1,6 @@
 cask "tenantcal" do
-  version "1.27.0"
-  sha256 "5cfdcce422759671e7d7ceb4ba31528dc427b4c376f13fd7d667768fe71ca3f2"
+  version "1.27.1"
+  sha256 "c84d541e9db2401560f191c515f745c170e4b04de943ca12714ff010df65280e"
 
   url "https://sync365cal.com/releases/CalSync-#{version}.zip"
   name "TenantCal"
